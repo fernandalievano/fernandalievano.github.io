@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sonderly · Fernanda Ibarra Liévano</title>
+  <meta name="description" content="A Stanford team project about discovering culture through personal audio stories.">
+  <meta name="theme-color" content="#3559c7">
+  <meta property="og:title" content="Sonderly · Fernanda Ibarra Liévano">
+  <meta property="og:description" content="A Stanford team project about discovering culture through personal audio stories.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/site.css">
+</head>
+<body id="top">
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../../index.html" aria-label="Fernanda Ibarra Liévano, home">Fernanda<span>.</span></a>
+    <nav aria-label="Main navigation"><a href="../../index.html#work" class="nav-section">Projects</a><a href="../../work/index.html">Experience</a></nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+
+<article>
+  <div class="reading case-intro">
+    <a class="back" href="../../index.html#work">← All projects</a>
+    <h1>Sonderly</h1>
+    <div class="sonderly-opening">
+      <p class="sonderly-lead">Culture is more than a country on a map.</p>
+      <p>It’s the word your grandmother always said, the food that feels like home, or the tradition you didn’t realize was unusual until someone asked.</p>
+      <p>Those stories can go untold. Some fade between generations. Others get flattened into stereotypes.</p>
+      <p>Our Stanford team built Sonderly to give those stories a place to live. Share a short audio story, wander through someone else’s galaxy, and respond with a story of your own.</p>
+    </div>
+    <dl class="case-details"><div><dt>Role</dt><dd>Technical Product Manager</dd></div><div><dt>Context</dt><dd>Stanford CS147 and CS147L team project</dd></div><div><dt>Timeline</dt><dd>Fall 2026</dd></div></dl>
+    <a class="project-site-link" href="https://web.stanford.edu/class/cs147/projects/DesigningforSerendipity/Sonderly/">Visit the Sonderly team website <span aria-hidden="true">↗</span></a>
+  </div>
+  <div class="reading case-body">
+<section class="team-awards">
+  <h2>Awards &amp; recognition</h2>
+  <ul aria-label="Awards earned by the Sonderly team">
+    <li><strong>Best Demo</strong><span>First place</span></li>
+    <li><strong>Greatest Societal Impact</strong><span>First runner-up</span></li>
+    <li><strong>Best Overall Project</strong><span>Second runner-up</span></li>
+    <li><strong>Best Website</strong><span>Second runner-up</span></li>
+  </ul>
+</section>
+<section>
+  <h2>What we heard</h2>
+  <p>We interviewed people with different relationships to culture and identity. Some had stories they rarely got to share. Others wanted to talk about their own experiences without being expected to speak for an entire group. We also heard how easy it was to mistake familiarity with a few cultural facts for knowing how someone experiences their culture. We chose to build around personal memories and give listeners a way to follow their curiosity.</p>
+</section>
+<section>
+  <h2>From maps to constellations</h2>
+  <p>Early prototypes represented stories as small worlds. During testing, people read those worlds as countries. That interpretation made location feel like the main way to find a story. In the next prototype, a galaxy represented one storyteller and each star opened a story. Listeners could explore different memories from the same person, across topics like food, music, or home. A storyteller could add to their galaxy over time.</p>
+  <figure class="project-figure">
+    <img src="../../assets/projects/sonderly-explore-iterations.jpg" width="736" height="582" alt="Side-by-side Explore prototypes. The paper World View uses a land-shaped outline; the mid-fidelity screen shows separate galaxies on a dark sky." loading="lazy" decoding="async">
+    <figcaption>Left: paper map. Right: mid-fidelity Explore screen. The prototypes show how the team changed what visitors would see and select first.</figcaption>
+  </figure>
+</section>
+<section>
+  <h2>How the app worked</h2>
+  <ol class="sonderly-screens">
+    <li>
+      <img src="../../assets/projects/sonderly-discover.jpg" width="308" height="604" alt="Explore screen with connected story stars and topic filters." loading="lazy" decoding="async">
+      <h3>Discover a story</h3>
+      <p>Topic filters narrow the constellation. Each star opens a personal story.</p>
+    </li>
+    <li>
+      <img src="../../assets/projects/sonderly-share.jpg" width="308" height="604" alt="Story creation screen with Music selected and a question about songs associated with home." loading="lazy" decoding="async">
+      <h3>Find a way in</h3>
+      <p>A specific prompt gives someone a memory to start from when they record.</p>
+    </li>
+    <li>
+      <img src="../../assets/projects/sonderly-respond.jpg" width="308" height="604" alt="Conversation screen with audio replies, playback controls, and transcript buttons." loading="lazy" decoding="async">
+      <h3>Keep talking</h3>
+      <p>Replies stay in the conversation, with transcripts available beside the recordings.</p>
+    </li>
+  </ol>
+  <p>We built the app with React Native and Expo, with Supabase for accounts, story data, and media. As Technical Product Manager, one area I worked on was connecting recorded stories to automatic transcripts through Groq’s Whisper API, so listeners could read along or read a story on its own.</p>
+  <figure class="project-figure project-demo">
+    <video controls playsinline preload="none" width="1800" height="1012" poster="../../assets/projects/sonderly.jpg" aria-label="Sonderly team pitch and app demo">
+      <source src="../../assets/projects/sonderly-demo.mp4" type="video/mp4">
+    </video>
+    <figcaption>Team pitch and app walkthrough. <a href="../../assets/projects/sonderly-demo.mp4">Open video separately ↗</a></figcaption>
+  </figure>
+</section>
+<section>
+  <h2>What testing changed</h2>
+  <p>Some people wanted to share but stalled when it came time to record. We switched to more specific prompts about things like food, language, family, and home. A heuristic evaluation also surfaced trouble finding conversations and telling which notifications were new. We made comments easier to reach and added clearer navigation and unread indicators.</p>
+  <p>Across five usability tests, participants completed 13 of 14 tasks in under three minutes. Their recordings averaged about 47 seconds against a two-minute target. We had evidence that people could get through the flow, and a separate question about whether the prompts helped them tell the stories they wanted to share. We’d test that by examining what people chose to include, alongside how long they spoke.</p>
+</section>
+</div>
+</article>
+<div class="reading next"><a href="../dreamers-roadmap/index.html">Next case study · Dreamers Roadmap →</a></div>
+
+</main>
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div><strong>Fernanda Ibarra Liévano</strong><p>Stanford, California</p></div>
+    <a class="back-top" href="#top">Back to top ↑</a>
+    <div class="contact"><a href="https://www.linkedin.com/in/fernandaibarralievano/">LinkedIn ↗</a><a href="mailto:lievano@stanford.edu">Email ↗</a></div>
+  </div>
+</footer>
+</body>
+</html>
